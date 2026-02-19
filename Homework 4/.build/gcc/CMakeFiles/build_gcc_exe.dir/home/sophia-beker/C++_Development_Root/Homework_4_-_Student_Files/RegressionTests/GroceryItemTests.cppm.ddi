@@ -1,0 +1,28 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o",
+"provides": [
+{
+"logical-name": "Regression.GroceryItemTests",
+"is-interface": true
+}
+],
+"requires": [
+{
+"logical-name": "GroceryItem"
+}
+,
+{
+"logical-name": "std"
+}
+,
+{
+"logical-name": "Regression.CheckResults"
+}
+]
+}
+],
+"version": 0,
+"revision": 0
+}

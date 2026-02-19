@@ -1,0 +1,17 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/b6094ba71529.bmi",
+"provides": [
+{
+"logical-name": "std",
+"is-interface": true
+}
+],
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

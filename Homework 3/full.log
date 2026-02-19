@@ -1,0 +1,192 @@
+
+
+
+GroceryItem Database Regression Test:
+  [PASSED] Database construction - Expected size                            
+  [PASSED] Database query - existing grocery item located                   
+  [PASSED] Database query - return pointer to grocery item in database 1    
+  [PASSED] Database query - return pointer to grocery item in database 2    
+  [PASSED] Database query - search for a non-existent grocery item          
+  [PASSED] Empty Database query - searching an empty database               
+  [PASSED] Database query - Searching for the last item                     
+  [PASSED] Database query - Searching for the first item                    
+
+
+GroceryItem Database Regression Test Summary: 8 of 8 (100%) tests passed
+
+
+
+
+GroceryItem Regression Test:  Construction
+  [PASSED] Default price                                          
+  [PASSED] Symmetrical Product Name mutator/query                 
+  [PASSED] Symmetrical Brand Name mutator/query                   
+  [PASSED] Symmetrical UPC code mutator/query                     
+  [PASSED] Symmetrical Price mutator/query                        
+  [PASSED] Grocery item construction with arguments               
+  [PASSED] Copy construction                                      
+  [PASSED] Move construction                                      
+  [PASSED] Copy assignment                                        
+  [PASSED] Move assignment                                        
+
+GroceryItem Regression Test:  Relational comparisons
+  [PASSED] Equality test - is equal                               
+  [PASSED] Equality test - floating point lower limit             
+  [PASSED] Equality test - floating point upper limit             
+  [PASSED] Inequality Product Name test                           
+  [PASSED] Inequality Brand Name test                             
+  [PASSED] Inequality UPC test                                    
+  [PASSED] Inequality Price test - lower limit                    
+  [PASSED] Inequality Price test - upper limit                    
+  [PASSED] Relational Price test                                  
+  [PASSED] Relational Brand Name test                             
+  [PASSED] Relational Product Name test                           
+  [PASSED] Relational UPC code test                               
+  [PASSED] Equality test - large floating point is equal          
+  [PASSED] Equality test - large floating point is not equal      
+  [PASSED] Equality test - large floating point lower limit       
+  [PASSED] Equality test - large floating point lower limit       
+
+GroceryItem Regression Test:  Input/Output
+  [PASSED] Field validation-1: UPC                                
+  [PASSED] Field validation-1: Brand Name                         
+  [PASSED] Field validation-1: Product Name                       
+  [PASSED] Field validation-1: Price                              
+  [PASSED] Stream state validation-1: whitespace                  
+  [PASSED] Delimiter validation-1: UPC/Brand                      
+  [PASSED] Delimiter validation-1: Brand/Product                  
+  [PASSED] Delimiter validation-1: Product/Price                  
+  [PASSED] Field validation-2: Unchanged Grocery Item             
+  [PASSED] Stream state validation-1: whitespace                  
+  [PASSED] Delimiter validation-2: UPC/Brand                      
+  [PASSED] Delimiter validation-2: Brand/Product                  
+  [PASSED] Delimiter validation-2: Product/Price                  
+  [PASSED] Field validation-3: Unchanged Grocery Item             
+  [PASSED] Delimiter validation-3: UPC/Brand                      
+  [PASSED] Delimiter validation-3: Brand/Product                  
+  [PASSED] Delimiter validation-3: Product/Price                  
+  [PASSED] Field validation-4: Unchanged Grocery Item             
+  [PASSED] Delimiter validation-4: UPC/Brand                      
+  [PASSED] Delimiter validation-4: Brand/Product                  
+  [PASSED] Delimiter validation-4: Product/Price                  
+  [PASSED] GroceryItem input parsing 1                            
+  [PASSED] GroceryItem input parsing 2                            
+  [PASSED] GroceryItem input parsing 3                            
+  [PASSED] GroceryItem input parsing 4                            
+  [PASSED] GroceryItem input parsing 5                            
+  [PASSED] GroceryItem input parsing 6                            
+  [PASSED] GroceryItem input parsing 7                            
+  [PASSED] Symmetrical GroceryItem insertion and extraction 1     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 2     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 3     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 4     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 5     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 6     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 7     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 8     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 9     
+  [PASSED] Symmetrical GroceryItem insertion and extraction 10    
+
+GroceryItem Regression Test:  Move Semantics
+  [PASSED] Copy VS Move Semantics - UPC Code Copy                 
+  [PASSED] Copy VS Move Semantics - UPC Code Move                 
+  [PASSED] Copy VS Move Semantics - Brand Name Copy               
+  [PASSED] Copy VS Move Semantics - Brand Name Move               
+  [PASSED] Copy VS Move Semantics - Product Name Copy             
+  [PASSED] Copy VS Move Semantics - Product Name Move             
+
+
+GroceryItem Regression Test Summary: 70 of 70 (100%) tests passed
+
+After   0 moves:     Broken Trolley           Working Trolley          Spare Trolley            
+                     ---------------------------------------------------------------------------
+                     eggs                                                                       
+                     bread                                                                      
+                     apple pie                                                                  
+                     hotdogs                                                                    
+                     rice krispies                                                              
+                     milk                                                                       
+                     ===========================================================================
+
+
+
+
+
+
+After   1 moves:     Broken Trolley           Working Trolley          Spare Trolley            
+                     ---------------------------------------------------------------------------
+                     bread                                                                      
+                     apple pie                                                                  
+                     hotdogs                                                                    
+                     rice krispies                                                              
+                     milk                                              eggs                     
+                     ===========================================================================
+
+
+
+
+
+
+After   2 moves:     Broken Trolley           Working Trolley          Spare Trolley            
+                     ---------------------------------------------------------------------------
+                     apple pie                                                                  
+                     hotdogs                                                                    
+                     rice krispies                                                              
+                     milk                     bread                    eggs                     
+                     ===========================================================================
+
+
+
+
+
+
+After   3 moves:     Broken Trolley           Working Trolley          Spare Trolley            
+                     ---------------------------------------------------------------------------
+                     hotdogs                                                                    
+                     rice krispies                                     apple pie                
+                     milk                     bread                    eggs                     
+                     ===========================================================================
+
+
+
+
+
+
+After   4 moves:     Broken Trolley           Working Trolley          Spare Trolley            
+                     ---------------------------------------------------------------------------
+                                                                       hotdogs                  
+                     rice krispies                                     apple pie                
+                     milk                     bread                    eggs                     
+                     ===========================================================================
+
+
+
+
+
+
+After   5 moves:     Broken Trolley           Working Trolley          Spare Trolley            
+                     ---------------------------------------------------------------------------
+                                                                       rice krispies            
+                                                                       hotdogs                  
+                                                                       apple pie                
+                     milk                     bread                    eggs                     
+                     ===========================================================================
+
+
+
+
+
+
+After   6 moves:     Broken Trolley           Working Trolley          Spare Trolley            
+                     ---------------------------------------------------------------------------
+                                                                       rice krispies            
+                                                                       hotdogs                  
+                                              milk                     apple pie                
+                                              bread                    eggs                     
+                     ===========================================================================
+
+
+
+
+
+

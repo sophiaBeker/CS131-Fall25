@@ -1,0 +1,63 @@
+My Grocery List
+    0: "", "", "eggs", 0.00,
+    1: "", "", "milk", 0.00,
+    2: "", "", "hot dogs", 0.00,
+    3: "", "", "bread", 0.00,
+
+My roommate's Grocery List
+    0: "", "Frito Lays", "potato chips", 0.00,
+    1: "", "Ruffles", "potato chips", 0.00,
+    2: "", "Bud Lite", "beer", 0.00,
+    3: "", "", "eggs", 0.00,
+    4: "", "", "pretzels", 0.00,
+
+Combined Grocery Lists
+    0: "", "", "eggs", 0.00,
+    1: "", "", "milk", 0.00,
+    2: "", "", "hot dogs", 0.00,
+    3: "", "Lakes 'Ole", "butter", 0.00,
+    4: "", "", "bread", 0.00,
+    5: "", "", "apples", 0.00,
+    6: "", "", "bananas", 0.00,
+    7: "", "Frito Lays", "potato chips", 0.00,
+    8: "", "Ruffles", "potato chips", 0.00,
+    9: "", "", "pretzels", 0.00,
+
+
+Expected results:
+    0: "", "", "eggs", 0.00,
+    1: "", "", "milk", 0.00,
+    2: "", "", "hot dogs", 0.00,
+    3: "", "Lakes 'Ole", "butter", 0.00,
+    4: "", "", "bread", 0.00,
+    5: "", "", "apples", 0.00,
+    6: "", "", "bananas", 0.00,
+    7: "", "Frito Lays", "potato chips", 0.00,
+    8: "", "Ruffles", "potato chips", 0.00,
+    9: "", "", "pretzels", 0.00,
+
+
+Actual results:  
+    0: "", "", "eggs", 0.00,
+    1: "", "", "milk", 0.00,
+    2: "", "", "hot dogs", 0.00,
+    3: "", "Lakes 'Ole", "butter", 0.00,
+    4: "", "", "bread", 0.00,
+    5: "", "", "apples", 0.00,
+    6: "", "", "bananas", 0.00,
+    7: "", "Frito Lays", "potato chips", 0.00,
+    8: "", "Ruffles", "potato chips", 0.00,
+    9: "", "", "pretzels", 0.00,
+
+
+Test results:    PASS
+
+    0: "", "", "Lemonade", 0.00,
+    1: "", "", "Pizza dough", 0.00,
+    2: "", "", "Pizza sauce", 0.00,
+    3: "", "", "Cheese", 0.00,
+    4: "", "", "Bread", 0.00,
+    5: "", "", "Butter", 0.00,
+    6: "", "", "Chocolate Ice Cream", 0.00,
+    7: "", "", "Cookie dough bites", 0.00,
+    8: "", "", "Ham", 0.00,

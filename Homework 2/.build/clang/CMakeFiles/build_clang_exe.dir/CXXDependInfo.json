@@ -1,0 +1,105 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "Clang",
+	"compiler-simulate-id" : "",
+	"config" : "Release",
+	"cxx-modules" : 
+	{
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/ExceptionString.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "modules",
+			"relative-directory" : "",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/ExceptionString.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/GroceryItem.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "modules",
+			"relative-directory" : "",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/GroceryItem.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/GroceryList.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "modules",
+			"relative-directory" : "",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/GroceryList.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/RegressionTests/CheckResults.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "modules",
+			"relative-directory" : "RegressionTests",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/RegressionTests/CheckResults.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "modules",
+			"relative-directory" : "RegressionTests",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/RegressionTests/GroceryItemTests.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		},
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/RegressionTests/GroceryListTests.cppm.o" : 
+		{
+			"bmi-only" : false,
+			"destination" : null,
+			"name" : "modules",
+			"relative-directory" : "RegressionTests",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/RegressionTests/GroceryListTests.cppm",
+			"type" : "CXX_MODULES",
+			"visibility" : "PUBLIC"
+		}
+	},
+	"database-info" : null,
+	"dir-cur-bld" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang",
+	"dir-cur-src" : "/home/sophia-beker/C++ Development Root/cmake",
+	"dir-top-bld" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang",
+	"dir-top-src" : "/home/sophia-beker/C++ Development Root/cmake",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : 
+	[
+		"/home/sophia-beker/C++ Development Root/Homework 2 - Student Files"
+	],
+	"language" : "CXX",
+	"linked-target-dirs" : 
+	[
+		"/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/__cmake_cxx23.dir"
+	],
+	"module-dir" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir",
+	"sources" : 
+	{
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/GroceryItem.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/GroceryItem.cpp"
+		},
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/GroceryList.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/GroceryList.cpp"
+		},
+		"CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/main.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/main.cpp"
+		}
+	}
+}

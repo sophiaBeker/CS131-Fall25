@@ -1,0 +1,6 @@
+-x c++-module
+-fmodule-output=CMakeFiles/build_clang_exe.dir/Regression.GroceryItemDatabaseTests.pcm
+-fmodule-file=std=CMakeFiles/__cmake_cxx23.dir/std.pcm
+-fmodule-file=GroceryItem=CMakeFiles/build_clang_exe.dir/GroceryItem.pcm
+-fmodule-file=GroceryItemDatabase=CMakeFiles/build_clang_exe.dir/GroceryItemDatabase.pcm
+-fmodule-file=Regression.CheckResults=CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm

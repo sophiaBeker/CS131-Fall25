@@ -1,0 +1,21 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_2_-_Student_Files/ExceptionString.cppm.o",
+      "provides": [
+        {
+          "is-interface": true,
+          "logical-name": "CSUF.CPSC131.exceptionString",
+          "source-path": "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/ExceptionString.cppm"
+        }
+      ],
+      "requires": [
+        {
+          "logical-name": "std"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

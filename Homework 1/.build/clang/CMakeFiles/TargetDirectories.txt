@@ -1,0 +1,5 @@
+/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang/CMakeFiles/__cmake_cxx23.dir
+/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang/CMakeFiles/__cmake_cxx26.dir
+/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir
+/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang/CMakeFiles/edit_cache.dir
+/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,4 @@
+/home/sophia-beker/C++ Development Root/Homework 3 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir
+/home/sophia-beker/C++ Development Root/Homework 3 - Student Files/.build/gcc/CMakeFiles/edit_cache.dir
+/home/sophia-beker/C++ Development Root/Homework 3 - Student Files/.build/gcc/CMakeFiles/rebuild_cache.dir
+/home/sophia-beker/C++ Development Root/Homework 3 - Student Files/.build/gcc/CMakeFiles/__CMAKE__CXX23@synth_901c121af405.dir

@@ -1,0 +1,6 @@
+$root .
+Regression.GroceryItemDatabaseTests CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemDatabaseTests.gcm
+Regression.CheckResults CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm
+GroceryItem CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm
+std CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi
+GroceryItemDatabase CMakeFiles/build_gcc_exe.dir/GroceryItemDatabase.gcm

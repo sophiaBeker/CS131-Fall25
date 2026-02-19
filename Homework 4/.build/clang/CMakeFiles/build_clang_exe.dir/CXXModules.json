@@ -1,0 +1,133 @@
+{
+	"modules" : 
+	{
+		"GroceryItem" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/GroceryItem.pcm",
+			"is-private" : false
+		},
+		"GroceryItemDatabase" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/GroceryItemDatabase.pcm",
+			"is-private" : false
+		},
+		"GroceryStore" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/GroceryStore.pcm",
+			"is-private" : false
+		},
+		"Regression.CheckResults" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm",
+			"is-private" : false
+		},
+		"Regression.GroceryItemDatabaseTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/Regression.GroceryItemDatabaseTests.pcm",
+			"is-private" : false
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/Regression.GroceryItemTests.pcm",
+			"is-private" : false
+		},
+		"Regression.GroceryStoreTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/Regression.GroceryStoreTests.pcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"GroceryItem" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/GroceryItem.pcm"
+		},
+		"GroceryItemDatabase" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/GroceryItemDatabase.pcm"
+		},
+		"GroceryStore" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/GroceryStore.pcm"
+		},
+		"Regression.CheckResults" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm"
+		},
+		"Regression.GroceryItemDatabaseTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/Regression.GroceryItemDatabaseTests.pcm"
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/Regression.GroceryItemTests.pcm"
+		},
+		"Regression.GroceryStoreTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/Regression.GroceryStoreTests.pcm"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__cmake_cxx23.dir/std.pcm"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__cmake_cxx23.dir/std.compat.pcm"
+		}
+	},
+	"usages" : 
+	{
+		"GroceryItem" : 
+		[
+			"std"
+		],
+		"GroceryItemDatabase" : 
+		[
+			"GroceryItem",
+			"std"
+		],
+		"GroceryStore" : 
+		[
+			"GroceryItem",
+			"std"
+		],
+		"Regression.CheckResults" : 
+		[
+			"std"
+		],
+		"Regression.GroceryItemDatabaseTests" : 
+		[
+			"GroceryItem",
+			"GroceryItemDatabase",
+			"Regression.CheckResults",
+			"std"
+		],
+		"Regression.GroceryItemTests" : 
+		[
+			"GroceryItem",
+			"Regression.CheckResults",
+			"std"
+		],
+		"Regression.GroceryStoreTests" : 
+		[
+			"GroceryItem",
+			"GroceryStore",
+			"Regression.CheckResults",
+			"std"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

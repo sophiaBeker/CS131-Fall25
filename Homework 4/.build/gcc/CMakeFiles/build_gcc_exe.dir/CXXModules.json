@@ -1,0 +1,133 @@
+{
+	"modules" : 
+	{
+		"GroceryItem" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm",
+			"is-private" : false
+		},
+		"GroceryItemDatabase" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/GroceryItemDatabase.gcm",
+			"is-private" : false
+		},
+		"GroceryStore" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/GroceryStore.gcm",
+			"is-private" : false
+		},
+		"Regression.CheckResults" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm",
+			"is-private" : false
+		},
+		"Regression.GroceryItemDatabaseTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemDatabaseTests.gcm",
+			"is-private" : false
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm",
+			"is-private" : false
+		},
+		"Regression.GroceryStoreTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 4 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.GroceryStoreTests.gcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"GroceryItem" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm"
+		},
+		"GroceryItemDatabase" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/GroceryItemDatabase.gcm"
+		},
+		"GroceryStore" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/GroceryStore.gcm"
+		},
+		"Regression.CheckResults" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm"
+		},
+		"Regression.GroceryItemDatabaseTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemDatabaseTests.gcm"
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm"
+		},
+		"Regression.GroceryStoreTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.GroceryStoreTests.gcm"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/2d995add4d3e.bmi"
+		}
+	},
+	"usages" : 
+	{
+		"GroceryItem" : 
+		[
+			"std"
+		],
+		"GroceryItemDatabase" : 
+		[
+			"GroceryItem",
+			"std"
+		],
+		"GroceryStore" : 
+		[
+			"GroceryItem",
+			"std"
+		],
+		"Regression.CheckResults" : 
+		[
+			"std"
+		],
+		"Regression.GroceryItemDatabaseTests" : 
+		[
+			"GroceryItem",
+			"GroceryItemDatabase",
+			"Regression.CheckResults",
+			"std"
+		],
+		"Regression.GroceryItemTests" : 
+		[
+			"GroceryItem",
+			"Regression.CheckResults",
+			"std"
+		],
+		"Regression.GroceryStoreTests" : 
+		[
+			"GroceryItem",
+			"GroceryStore",
+			"Regression.CheckResults",
+			"std"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

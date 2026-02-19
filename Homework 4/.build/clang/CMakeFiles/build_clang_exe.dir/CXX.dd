@@ -1,0 +1,30 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItem.cpp.o: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryItem.pcm
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItemDatabase.cpp.o: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryItem.pcm CMakeFiles/build_clang_exe.dir/GroceryItemDatabase.pcm
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryStore.cpp.o: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryItem.pcm CMakeFiles/build_clang_exe.dir/GroceryItemDatabase.pcm CMakeFiles/build_clang_exe.dir/GroceryStore.pcm
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/main.cpp.o: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryStore.pcm
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItem.cppm.o | CMakeFiles/build_clang_exe.dir/GroceryItem.pcm: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm
+  restat = 1
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItemDatabase.cppm.o | CMakeFiles/build_clang_exe.dir/GroceryItemDatabase.pcm: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryItem.pcm
+  restat = 1
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryStore.cppm.o | CMakeFiles/build_clang_exe.dir/GroceryStore.pcm: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryItem.pcm
+  restat = 1
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/CheckResults.cppm.o | CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm
+  restat = 1
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/GroceryItemDatabaseTests.cppm.o | CMakeFiles/build_clang_exe.dir/Regression.GroceryItemDatabaseTests.pcm: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryItem.pcm CMakeFiles/build_clang_exe.dir/GroceryItemDatabase.pcm CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm
+  restat = 1
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o | CMakeFiles/build_clang_exe.dir/Regression.GroceryItemTests.pcm: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryItem.pcm CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm
+  restat = 1
+
+build CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/GroceryStoreTests.cppm.o | CMakeFiles/build_clang_exe.dir/Regression.GroceryStoreTests.pcm: dyndep | CMakeFiles/__cmake_cxx23.dir/std.pcm CMakeFiles/build_clang_exe.dir/GroceryStore.pcm CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm
+  restat = 1
+

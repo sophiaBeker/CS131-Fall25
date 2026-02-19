@@ -1,0 +1,24 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryStore.cppm.o",
+"provides": [
+{
+"logical-name": "GroceryStore",
+"is-interface": true
+}
+],
+"requires": [
+{
+"logical-name": "GroceryItem"
+}
+,
+{
+"logical-name": "std"
+}
+]
+}
+],
+"version": 0,
+"revision": 0
+}

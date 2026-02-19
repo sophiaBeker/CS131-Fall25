@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I/usr/lib/llvm-20/bin/../lib/../share/libc++/v1 -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++23 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx23.dir/usr/lib/llvm-20/share/libc++/v1/std.cppm.o.modmap -o CMakeFiles/__cmake_cxx23.dir/usr/lib/llvm-20/share/libc++/v1/std.cppm.o -c /usr/lib/llvm-20/share/libc++/v1/std.cppm",
+  "file": "/usr/lib/llvm-20/share/libc++/v1/std.cppm",
+  "output": "CMakeFiles/__cmake_cxx23.dir/usr/lib/llvm-20/share/libc++/v1/std.cppm.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I/usr/lib/llvm-20/bin/../lib/../share/libc++/v1 -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++23 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx23.dir/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm.o.modmap -o CMakeFiles/__cmake_cxx23.dir/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm.o -c /usr/lib/llvm-20/share/libc++/v1/std.compat.cppm",
+  "file": "/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm",
+  "output": "CMakeFiles/__cmake_cxx23.dir/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I/usr/lib/llvm-20/bin/../lib/../share/libc++/v1 -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++26 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx26.dir/usr/lib/llvm-20/share/libc++/v1/std.cppm.o.modmap -o CMakeFiles/__cmake_cxx26.dir/usr/lib/llvm-20/share/libc++/v1/std.cppm.o -c /usr/lib/llvm-20/share/libc++/v1/std.cppm",
+  "file": "/usr/lib/llvm-20/share/libc++/v1/std.cppm",
+  "output": "CMakeFiles/__cmake_cxx26.dir/usr/lib/llvm-20/share/libc++/v1/std.cppm.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I/usr/lib/llvm-20/bin/../lib/../share/libc++/v1 -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++26 -Wno-reserved-module-identifier @CMakeFiles/__cmake_cxx26.dir/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm.o.modmap -o CMakeFiles/__cmake_cxx26.dir/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm.o -c /usr/lib/llvm-20/share/libc++/v1/std.compat.cppm",
+  "file": "/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm",
+  "output": "CMakeFiles/__cmake_cxx26.dir/usr/lib/llvm-20/share/libc++/v1/std.compat.cppm.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I\"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files\" -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++23 -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -DUSING_TOMS_SUGGESTIONS=1 -D__func__=__PRETTY_FUNCTION__ -Weverything -Wno-comma -Wno-unused-template -Wno-sign-conversion -Wno-exit-time-destructors -Wno-global-constructors -Wno-missing-prototypes -Wno-weak-vtables -Wno-padded -Wno-double-promotion -Wno-c++98-compat-pedantic -Wno-c++11-compat-pedantic -Wno-c++14-compat-pedantic -Wno-c++17-compat-pedantic -Wno-c++20-compat-pedantic -Wno-unsafe-buffer-usage -Wno-ctad-maybe-unsupported -Werror @CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o.modmap -o CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o -c \"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/GroceryItem.cpp\"",
+  "file": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/GroceryItem.cpp",
+  "output": "CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I\"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files\" -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++23 -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -DUSING_TOMS_SUGGESTIONS=1 -D__func__=__PRETTY_FUNCTION__ -Weverything -Wno-comma -Wno-unused-template -Wno-sign-conversion -Wno-exit-time-destructors -Wno-global-constructors -Wno-missing-prototypes -Wno-weak-vtables -Wno-padded -Wno-double-promotion -Wno-c++98-compat-pedantic -Wno-c++11-compat-pedantic -Wno-c++14-compat-pedantic -Wno-c++17-compat-pedantic -Wno-c++20-compat-pedantic -Wno-unsafe-buffer-usage -Wno-ctad-maybe-unsupported -Werror @CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/main.cpp.o.modmap -o CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/main.cpp.o -c \"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/main.cpp\"",
+  "file": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/main.cpp",
+  "output": "CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/main.cpp.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I\"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files\" -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++23 -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -DUSING_TOMS_SUGGESTIONS=1 -D__func__=__PRETTY_FUNCTION__ -Weverything -Wno-comma -Wno-unused-template -Wno-sign-conversion -Wno-exit-time-destructors -Wno-global-constructors -Wno-missing-prototypes -Wno-weak-vtables -Wno-padded -Wno-double-promotion -Wno-c++98-compat-pedantic -Wno-c++11-compat-pedantic -Wno-c++14-compat-pedantic -Wno-c++17-compat-pedantic -Wno-c++20-compat-pedantic -Wno-unsafe-buffer-usage -Wno-ctad-maybe-unsupported -Werror @CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cppm.o.modmap -o CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cppm.o -c \"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/GroceryItem.cppm\"",
+  "file": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/GroceryItem.cppm",
+  "output": "CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cppm.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I\"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files\" -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++23 -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -DUSING_TOMS_SUGGESTIONS=1 -D__func__=__PRETTY_FUNCTION__ -Weverything -Wno-comma -Wno-unused-template -Wno-sign-conversion -Wno-exit-time-destructors -Wno-global-constructors -Wno-missing-prototypes -Wno-weak-vtables -Wno-padded -Wno-double-promotion -Wno-c++98-compat-pedantic -Wno-c++11-compat-pedantic -Wno-c++14-compat-pedantic -Wno-c++17-compat-pedantic -Wno-c++20-compat-pedantic -Wno-unsafe-buffer-usage -Wno-ctad-maybe-unsupported -Werror @CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/CheckResults.cppm.o.modmap -o CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/CheckResults.cppm.o -c \"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/RegressionTests/CheckResults.cppm\"",
+  "file": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/RegressionTests/CheckResults.cppm",
+  "output": "CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/CheckResults.cppm.o"
+},
+{
+  "directory": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/clang",
+  "command": "/usr/bin/clang++ -I\"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files\" -pthread -stdlib=libc++ -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -std=c++23 -g1 -O3 -DNDEBUG -flto=auto -fvisibility=hidden -DUSING_TOMS_SUGGESTIONS=1 -D__func__=__PRETTY_FUNCTION__ -Weverything -Wno-comma -Wno-unused-template -Wno-sign-conversion -Wno-exit-time-destructors -Wno-global-constructors -Wno-missing-prototypes -Wno-weak-vtables -Wno-padded -Wno-double-promotion -Wno-c++98-compat-pedantic -Wno-c++11-compat-pedantic -Wno-c++14-compat-pedantic -Wno-c++17-compat-pedantic -Wno-c++20-compat-pedantic -Wno-unsafe-buffer-usage -Wno-ctad-maybe-unsupported -Werror @CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o.modmap -o CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o -c \"/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/RegressionTests/GroceryItemTests.cppm\"",
+  "file": "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/RegressionTests/GroceryItemTests.cppm",
+  "output": "CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o"
+}
+]

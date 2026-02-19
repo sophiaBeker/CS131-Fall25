@@ -1,0 +1,4 @@
+-fmodule-file=std=CMakeFiles/__cmake_cxx23.dir/std.pcm
+-fmodule-file=GroceryItem=CMakeFiles/build_clang_exe.dir/GroceryItem.pcm
+-fmodule-file=CSUF.CPSC131.exceptionString=CMakeFiles/build_clang_exe.dir/CSUF.CPSC131.exceptionString.pcm
+-fmodule-file=GroceryList=CMakeFiles/build_clang_exe.dir/GroceryList.pcm

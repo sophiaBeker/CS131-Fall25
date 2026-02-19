@@ -1,0 +1,69 @@
+{
+	"modules" : 
+	{
+		"GroceryItem" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm",
+			"is-private" : false
+		},
+		"Regression.CheckResults" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm",
+			"is-private" : false
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"GroceryItem" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm"
+		},
+		"Regression.CheckResults" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm"
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/b6094ba71529.bmi"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/2d995add4d3e.bmi"
+		}
+	},
+	"usages" : 
+	{
+		"GroceryItem" : 
+		[
+			"std"
+		],
+		"Regression.CheckResults" : 
+		[
+			"std"
+		],
+		"Regression.GroceryItemTests" : 
+		[
+			"GroceryItem",
+			"Regression.CheckResults",
+			"std"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

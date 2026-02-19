@@ -1,0 +1,115 @@
+{
+	"modules" : 
+	{
+		"CSUF.CPSC131.exceptionString" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/CSUF.CPSC131.exceptionString.pcm",
+			"is-private" : false
+		},
+		"GroceryItem" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/GroceryItem.pcm",
+			"is-private" : false
+		},
+		"GroceryList" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/GroceryList.pcm",
+			"is-private" : false
+		},
+		"Regression.CheckResults" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm",
+			"is-private" : false
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/Regression.GroceryItemTests.pcm",
+			"is-private" : false
+		},
+		"Regression.GroceryListTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/clang/CMakeFiles/build_clang_exe.dir/Regression.GroceryListTests.pcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"CSUF.CPSC131.exceptionString" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/CSUF.CPSC131.exceptionString.pcm"
+		},
+		"GroceryItem" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/GroceryItem.pcm"
+		},
+		"GroceryList" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/GroceryList.pcm"
+		},
+		"Regression.CheckResults" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/Regression.CheckResults.pcm"
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/Regression.GroceryItemTests.pcm"
+		},
+		"Regression.GroceryListTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_clang_exe.dir/Regression.GroceryListTests.pcm"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__cmake_cxx23.dir/std.pcm"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__cmake_cxx23.dir/std.compat.pcm"
+		}
+	},
+	"usages" : 
+	{
+		"CSUF.CPSC131.exceptionString" : 
+		[
+			"std"
+		],
+		"GroceryItem" : 
+		[
+			"std"
+		],
+		"GroceryList" : 
+		[
+			"GroceryItem",
+			"std"
+		],
+		"Regression.CheckResults" : 
+		[
+			"std"
+		],
+		"Regression.GroceryItemTests" : 
+		[
+			"GroceryItem",
+			"Regression.CheckResults",
+			"std"
+		],
+		"Regression.GroceryListTests" : 
+		[
+			"GroceryItem",
+			"GroceryList",
+			"Regression.CheckResults",
+			"std"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

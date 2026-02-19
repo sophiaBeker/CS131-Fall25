@@ -1,0 +1,115 @@
+{
+	"modules" : 
+	{
+		"CSUF.CPSC131.exceptionString" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/CSUF.CPSC131.exceptionString.gcm",
+			"is-private" : false
+		},
+		"GroceryItem" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm",
+			"is-private" : false
+		},
+		"GroceryList" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/GroceryList.gcm",
+			"is-private" : false
+		},
+		"Regression.CheckResults" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm",
+			"is-private" : false
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm",
+			"is-private" : false
+		},
+		"Regression.GroceryListTests" : 
+		{
+			"bmi" : "/home/sophia-beker/C++ Development Root/Homework 2 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/Regression.GroceryListTests.gcm",
+			"is-private" : false
+		}
+	},
+	"references" : 
+	{
+		"CSUF.CPSC131.exceptionString" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/CSUF.CPSC131.exceptionString.gcm"
+		},
+		"GroceryItem" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm"
+		},
+		"GroceryList" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/GroceryList.gcm"
+		},
+		"Regression.CheckResults" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm"
+		},
+		"Regression.GroceryItemTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm"
+		},
+		"Regression.GroceryListTests" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/build_gcc_exe.dir/Regression.GroceryListTests.gcm"
+		},
+		"std" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__CMAKE__CXX23@synth_b84010d9dc3d.dir/b6094ba71529.bmi"
+		},
+		"std.compat" : 
+		{
+			"lookup-method" : "by-name",
+			"path" : "CMakeFiles/__CMAKE__CXX23@synth_b84010d9dc3d.dir/2d995add4d3e.bmi"
+		}
+	},
+	"usages" : 
+	{
+		"CSUF.CPSC131.exceptionString" : 
+		[
+			"std"
+		],
+		"GroceryItem" : 
+		[
+			"std"
+		],
+		"GroceryList" : 
+		[
+			"GroceryItem",
+			"std"
+		],
+		"Regression.CheckResults" : 
+		[
+			"std"
+		],
+		"Regression.GroceryItemTests" : 
+		[
+			"GroceryItem",
+			"Regression.CheckResults",
+			"std"
+		],
+		"Regression.GroceryListTests" : 
+		[
+			"GroceryItem",
+			"GroceryList",
+			"Regression.CheckResults",
+			"std"
+		],
+		"std.compat" : 
+		[
+			"std"
+		]
+	}
+}

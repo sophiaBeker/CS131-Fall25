@@ -1,0 +1,43 @@
+# ninja log v5
+22	346	1757915006237334661	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/CheckResults.cppm.o	e589f2a4f7284fae
+5	9	1759613926913661034	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/CheckResults.cppm.o.modmap	fac4bb2b2ab41d1d
+1	5	1759613926913997518	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/2d995add4d3e.bmi.modmap	fd0ce367e3ab7d15
+1	5	1759613926913997518	/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/gcc/CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/CXXModules.json	fd0ce367e3ab7d15
+12	60	1759613444687999358	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cppm.o.ddi	565880e4c3a37efa
+556	1527	1759613446153999352	CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm	7c0d18e5852ced62
+1	5	1759613926913997518	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/b6094ba71529.bmi.modmap	fd0ce367e3ab7d15
+556	1527	1759613446153999352	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o	7c0d18e5852ced62
+6	16	1757915005907442189	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/CheckResults.cppm.o.ddi	ba1f10328b80c11f
+5	9	1759613926913661034	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/main.cpp.o.modmap	fac4bb2b2ab41d1d
+5	9	1759613926913661034	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o.modmap	fac4bb2b2ab41d1d
+261	2714	1757806219067993585	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/b6094ba71529.bmi	f1400bb1c20edbfc
+9	1467	1759613928378807989	/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/bin/project_gxx_Release	7b8125db97d11275
+5	9	1759613926913661034	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o.modmap	fac4bb2b2ab41d1d
+5	9	1759613926913661034	CMakeFiles/build_gcc_exe.dir/CXX.dd	fac4bb2b2ab41d1d
+22	346	1757915006237334661	CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm	e589f2a4f7284fae
+71	556	1759613445183999356	CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm	78d6d862371879d2
+556	1362	1759613445988999353	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/main.cpp.o	f0f0575785a1c933
+12	63	1759613444690824485	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o.ddi	6de1a18c798475b
+5	9	1759613926913661034	/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/CXXModules.json	fac4bb2b2ab41d1d
+5	9	1759613926913661034	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cppm.o.modmap	fac4bb2b2ab41d1d
+7	16	1757915005908114157	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o.ddi	6054831fde80c03b
+1	5	1759613926913997518	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/CXX.dd	fd0ce367e3ab7d15
+12	60	1759613444687999358	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/main.cpp.o.ddi	30309fd96a7eba20
+1	13	1757806216394010876	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/2d995add4d3e.bmi.ddi	aa667d415922153d
+71	556	1759613445183999356	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cppm.o	78d6d862371879d2
+1	237	1757806216618552293	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/b6094ba71529.bmi.ddi	cddab31adaeb3301
+556	1371	1759613445998999353	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o	e6eded971224ae2d
+12	23	1761261546190282423	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/CXX.dd	fd0ce367e3ab7d15
+12	23	1761261546190282423	/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/gcc/CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/CXXModules.json	fd0ce367e3ab7d15
+12	23	1761261546190282423	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/b6094ba71529.bmi.modmap	fd0ce367e3ab7d15
+12	23	1761261546190282423	CMakeFiles/__CMAKE__CXX23@synth_fe4729392bae.dir/2d995add4d3e.bmi.modmap	fd0ce367e3ab7d15
+24	122	1761261546324280508	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o.ddi	6de1a18c798475b
+122	133	1761261546324280508	CMakeFiles/build_gcc_exe.dir/CXX.dd	fac4bb2b2ab41d1d
+122	133	1761261546324280508	/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/.build/gcc/CMakeFiles/build_gcc_exe.dir/CXXModules.json	fac4bb2b2ab41d1d
+122	133	1761261546324280508	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o.modmap	fac4bb2b2ab41d1d
+122	133	1761261546324280508	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/main.cpp.o.modmap	fac4bb2b2ab41d1d
+122	133	1761261546324280508	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cppm.o.modmap	fac4bb2b2ab41d1d
+122	133	1761261546324280508	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/CheckResults.cppm.o.modmap	fac4bb2b2ab41d1d
+122	133	1761261546324280508	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o.modmap	fac4bb2b2ab41d1d
+134	2132	1761261548334251884	CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_1_-_Student_Files/GroceryItem.cpp.o	e6eded971224ae2d
+2132	5453	1761261551635852962	/home/sophia-beker/C++ Development Root/Homework 1 - Student Files/bin/project_gxx_Release	7b8125db97d11275

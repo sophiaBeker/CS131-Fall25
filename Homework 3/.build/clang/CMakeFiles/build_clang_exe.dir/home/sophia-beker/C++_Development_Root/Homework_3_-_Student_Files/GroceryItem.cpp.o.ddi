@@ -1,0 +1,17 @@
+{
+  "revision": 0,
+  "rules": [
+    {
+      "primary-output": "CMakeFiles/build_clang_exe.dir/home/sophia-beker/C++_Development_Root/Homework_3_-_Student_Files/GroceryItem.cpp.o",
+      "requires": [
+        {
+          "logical-name": "std"
+        },
+        {
+          "logical-name": "GroceryItem"
+        }
+      ]
+    }
+  ],
+  "version": 1
+}

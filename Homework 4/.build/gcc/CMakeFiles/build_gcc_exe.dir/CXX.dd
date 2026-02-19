@@ -1,0 +1,30 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItem.cpp.o: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItemDatabase.cpp.o: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi CMakeFiles/build_gcc_exe.dir/GroceryItemDatabase.gcm
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryStore.cpp.o: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm CMakeFiles/build_gcc_exe.dir/GroceryStore.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi CMakeFiles/build_gcc_exe.dir/GroceryItemDatabase.gcm
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/main.cpp.o: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryStore.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItem.cppm.o | CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm: dyndep | CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi
+  restat = 1
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryItemDatabase.cppm.o | CMakeFiles/build_gcc_exe.dir/GroceryItemDatabase.gcm: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi
+  restat = 1
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/GroceryStore.cppm.o | CMakeFiles/build_gcc_exe.dir/GroceryStore.gcm: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi
+  restat = 1
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/CheckResults.cppm.o | CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm: dyndep | CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi
+  restat = 1
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/GroceryItemDatabaseTests.cppm.o | CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemDatabaseTests.gcm: dyndep | CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi CMakeFiles/build_gcc_exe.dir/GroceryItemDatabase.gcm
+  restat = 1
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/GroceryItemTests.cppm.o | CMakeFiles/build_gcc_exe.dir/Regression.GroceryItemTests.gcm: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryItem.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm
+  restat = 1
+
+build CMakeFiles/build_gcc_exe.dir/home/sophia-beker/C++_Development_Root/Homework_4_-_Student_Files/RegressionTests/GroceryStoreTests.cppm.o | CMakeFiles/build_gcc_exe.dir/Regression.GroceryStoreTests.gcm: dyndep | CMakeFiles/build_gcc_exe.dir/GroceryStore.gcm CMakeFiles/__CMAKE__CXX23@synth_015d04adac5e.dir/b6094ba71529.bmi CMakeFiles/build_gcc_exe.dir/Regression.CheckResults.gcm
+  restat = 1
+
